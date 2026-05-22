@@ -1,0 +1,6 @@
+Customer_Id,Name,Amount,City
+1,Alice,500,Pune
+2,Bob,700,Mumbai
+3,Charlie,,Delhi
+4,David,1200,Pune
+5,Eve,300,Mumbai
